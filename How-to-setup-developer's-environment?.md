@@ -16,6 +16,12 @@ npm ci
 
 3. Duplicate file .env.example in the root, rename it to .env and fill in the blanks.
 
+4. Change provider field in file ./prisma/schema.prisma to the provider you've selected. 
+Available providers:
+```
+postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
+```
+
 4. Run command to setup Prisma:
 
 ```
