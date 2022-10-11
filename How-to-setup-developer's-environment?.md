@@ -1,8 +1,8 @@
-# What's needed:
+# What's needed
 - MySQL database
 - Node.js with version > 16
 
-# Steps to set up:
+# Steps to set up
 1. Clone the repository:
 ```
 git clone https://github.com/hyter99/AI_22-23_L1.git
