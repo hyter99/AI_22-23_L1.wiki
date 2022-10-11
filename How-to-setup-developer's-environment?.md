@@ -15,6 +15,12 @@ npm ci
 
 3. Duplicate file .env.example in the root, rename it to .env and fill in the blanks.
 
+4. Run command to setup Prisma:
+
+```
+npx prisma db push
+```
+
 # Start development
 
 Backend:
