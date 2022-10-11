@@ -1,6 +1,6 @@
 # What's needed
-- MySQL database
-- Node.js with version > 16
+- [Database suppported by prisma](https://www.prisma.io/docs/reference/database-reference/supported-databases) (MySQL, Postgres, SQL Server etc.)
+- [Node.js](https://nodejs.org/en/) with version > 16
 
 # Steps to set up
 1. Clone the repository:
@@ -10,6 +10,7 @@ git clone https://github.com/hyter99/AI_22-23_L1.git
 
 2. Install dependencies:
 ```
+cd AI_22-23-L1
 npm ci
 ```
 
