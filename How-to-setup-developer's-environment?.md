@@ -19,7 +19,7 @@ npm ci
 4. Run command to setup Prisma:
 
 ```
-npx prisma db push
+npx prisma migrate deploy
 ```
 
 # Start development
