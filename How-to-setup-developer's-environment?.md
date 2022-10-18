@@ -28,6 +28,12 @@ postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 npx prisma migrate deploy
 ```
 
+5. Generate prisma client
+
+```
+npx prisma generate
+```
+
 # Start development
 
 Backend:
