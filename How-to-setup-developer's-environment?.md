@@ -34,6 +34,16 @@ npx prisma migrate deploy
 npx prisma generate
 ```
 
+Optionally:
+- Reset prisma migration
+```
+npx prisma migrate reset
+```
+- Apply seed.ts file
+```
+npx prisma db seed
+```
+
 # Start development
 
 Backend:
