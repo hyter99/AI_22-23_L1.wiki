@@ -35,7 +35,7 @@ npx prisma generate
 ```
 
 Optionally:
-- Reset prisma migration
+- Reset prisma migration (when there was new migration and we want to reset data in DB)
 ```
 npx prisma migrate reset
 ```
