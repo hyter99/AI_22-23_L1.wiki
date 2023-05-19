@@ -4,9 +4,9 @@
 
 # Steps to set up
 # 1. Clone the repository:
-``
+```
 git clone https://github.com/hyter99/AI_22-23_L1.git
-``
+```
 
 # 2. Install dependencies:
 ```
