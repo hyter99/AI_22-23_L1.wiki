@@ -35,7 +35,7 @@ Where **name_of_migration** is optional custom string which content should corre
 ### Note:
 If **--create-only** option is ommited, migration will be created and immediately applied to existing database.
 
-# 7. Apply migrations to database (and create migration files, if it wasn't done previously):
+# 7. Apply migrations to database (and create migration file, if it wasn't done previously):
 ```
 npx prisma migrate dev [--name <name_of_migration>]
 ```
