@@ -47,22 +47,22 @@ npx prisma migrate deploy [--name <name_of_migration>]
 Command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
 
 ## Optionally:
-- Reset prisma migration (when there was new migration and we want to reset data in DB)
+* Reset prisma migration (when there was new migration and we want to reset data in DB)
 ```
 npx prisma migrate reset
 ```
-- Apply seed.ts file
+* Apply seed.ts file
 ```
 npx prisma db seed
 ```
 
-- Command to create models in **schema.prisma** file from existing database schema:
+* command to create models in **schema.prisma** file from existing database schema:
 ```
 npx prisma db pull
 ```
-
 ### Note:
 All models inside **schema.prisma** file should be removed before running this command. There should be only specified **datasource db** object (with proper database type and connection string).
+
 # Start development
 
 ### Backend:
