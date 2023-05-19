@@ -26,17 +26,16 @@ postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 npx prisma generate
 ```
 
-# 6. (Optionally when migration isn't done yet) Generate migration file:
+# 6. Generate migration file (optionally):
 
 ```
 prisma migrate dev --create-only --name <name_of_migration>
 ```
 Where **name_of_migration** is custom string which content should correspond to changes made to model.
-
 ### Note:
 If **--create-only** option is ommited, migration will be created and immediately applied to existing database.
 
-# 7. Run command to setup Prisma by using migrations:
+# 7. Apply migrations to database (and create migrations, if it wasn't done previously):
 ```
 npx prisma migrate dev
 ```
