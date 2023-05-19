@@ -28,9 +28,8 @@ prisma migrate dev --create-only --name <name_of_migration>
 ```
 Where _name_of_migration_ is custom string which content should correspond to changes made to model.
 Note: if **--create-only** option is ommited, migration will be created and immediately applied to existing database.
+
 5. Run command to setup Prisma:
-
-
 ```
 npx prisma migrate dev
 ```
@@ -39,8 +38,8 @@ or
 npx prisma migrate deploy
 ```
 Note: command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
-6. Generate prisma client
 
+6. Generate prisma client:
 ```
 npx prisma generate
 ```
