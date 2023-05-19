@@ -28,7 +28,7 @@ prisma migrate dev --create-only --name <name_of_migration>
 ```
 Where **name_of_migration** is custom string which content should correspond to changes made to model.
 
-### Note: if **--create-only** option is ommited, migration will be created and immediately applied to existing database.
+### Note:### if **--create-only** option is ommited, migration will be created and immediately applied to existing database.
 
 # 6. Run command to setup Prisma by using migrations:
 ```
