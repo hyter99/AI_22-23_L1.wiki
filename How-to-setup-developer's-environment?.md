@@ -21,7 +21,7 @@ Available providers:
 ```
 postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 ```
-# 5. Generate prisma client:
+# 5. Generate PrismaClient:
 ```
 npx prisma generate
 ```
