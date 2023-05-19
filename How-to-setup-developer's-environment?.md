@@ -24,7 +24,7 @@ postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 5. (Optionaly when migration isn't done yet) Generate migration file:
 
 ```
-prisma migrate dev --create-only --name _<name_of_migration>_
+prisma migrate dev --create-only --name <name_of_migration>
 ```
 Where _name_of_migration_ is custom string which content should correspond to changes made to model.
 Note: if **--create-only** option is ommited, migration will be created and immediately applied to existing database.
