@@ -21,14 +21,25 @@ Available providers:
 ```
 postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 ```
+4. (Optionaly when migration isn't done yet) Generate migration file:
 
-4. Run command to setup Prisma:
+```
+prisma migrate dev --create-only --name <name_of_migration>
+```
+Where _name_of_migration_ is custom string which content should correspond to changes made to model.
+Note: if **--create-only** option is ommited, migration will be created and immediately applied to existing database.
+5. Run command to setup Prisma:
 
+
+```
+npx prisma migrate dev
+```
+or
 ```
 npx prisma migrate deploy
 ```
-
-5. Generate prisma client
+Note: command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
+6. Generate prisma client
 
 ```
 npx prisma generate
@@ -44,6 +55,13 @@ npx prisma migrate reset
 npx prisma db seed
 ```
 
+# Command to create models in **schema.prisma** file from existing database schema:
+
+```
+npx prisma db pull
+```
+
+Note: all models inside **schema.prisma** file should be removed before running this command. There should be only specified **datasource db** object (with proper database type and connection string).
 # Start development
 
 Backend:
