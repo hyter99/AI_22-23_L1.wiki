@@ -21,7 +21,7 @@ Available providers:
 ```
 postgresql, mysql, sqlite, sqlserver, mongodb, cockroachdb
 ```
-# 5. (Optionaly when migration isn't done yet) Generate migration file:
+# 5. (Optionally when migration isn't done yet) Generate migration file:
 
 ```
 prisma migrate dev --create-only --name <name_of_migration>
