@@ -46,7 +46,7 @@ npx prisma migrate deploy [--name <name_of_migration>]
 > ### Note:
 > Command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
 
-## Optionally:
+## Useful commands:
 * Reset prisma migration (when there was new migration and we want to reset data in DB)
 ```
 npx prisma migrate reset
