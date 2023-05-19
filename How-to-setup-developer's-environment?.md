@@ -33,7 +33,7 @@ npx prisma migrate dev --create-only [--name <name_of_migration>]
 ```
 Where **name_of_migration** is optional custom string which content should correspond to changes made to model.
 > ### Note:
-If **--create-only** option is ommited, migration will be created and immediately applied to existing database.
+> If **--create-only** option is ommited, migration will be created and immediately applied to existing database.
 
 # 7. Apply migrations to database (and create migration file, if it wasn't done previously):
 ```
@@ -44,7 +44,7 @@ or
 npx prisma migrate deploy [--name <name_of_migration>]
 ```
 > ### Note:
-Command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
+> Command with **dev** is safer than command with **deploy** ending (the second one doesn't check previous migration and database integrity - it just forces the migration to be performed).
 
 ## Optionally:
 * Reset prisma migration (when there was new migration and we want to reset data in DB)
@@ -61,7 +61,7 @@ npx prisma db seed
 npx prisma db pull
 ```
 > ### Note:
-All models inside **schema.prisma** file should be removed before running this command. There should be only specified **datasource db** object (with proper database type and connection string).
+> All models inside **schema.prisma** file should be removed before running this command. There should be only specified **datasource db** object (with proper database type and connection string).
 
 # Start development
 
