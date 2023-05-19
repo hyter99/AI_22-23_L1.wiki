@@ -56,7 +56,7 @@ npx prisma migrate reset
 npx prisma db seed
 ```
 
-# Command to create models in **schema.prisma** file from existing database schema:
+- Command to create models in **schema.prisma** file from existing database schema:
 ```
 npx prisma db pull
 ```
