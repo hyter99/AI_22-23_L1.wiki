@@ -60,7 +60,7 @@ npx prisma db seed
 ```
 npx prisma db pull
 ```
-> ### Note:
+> ### Note (for `npx prisma db pull`):
 > All models inside **schema.prisma** file should be removed before running this command. There should be only specified **datasource db** object (with proper database type and connection string).
 
 # Start development
